@@ -3,138 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Shaun Santa Cruz - Front-End Web Developer</title>
-    <meta name="description" content="Shaun Santa Cruz - Front-End Web Developer based in Missoula, Montana">
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Shaun Santa Cruz - WordPress Developer in Missoula, Montana</title>
+    <meta name="description" content="Missoula web developer with 20+ years of experience building and maintaining websites for nonprofits, small businesses, and agencies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shaunsantacruz.com/">
+    <meta property="og:title" content="Shaun Santa Cruz - WordPress Developer in Missoula, Montana">
+    <meta property="og:description" content="Missoula web developer with 20+ years of experience building and maintaining websites for nonprofits, small businesses, and agencies.">
+    <link rel="canonical" href="https://shaunsantacruz.com/">
+    <link rel="stylesheet" href="css/styles-v2.css">
+    <link rel="stylesheet" href="css/proof.css">
 
 
     <link rel="shortcut icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#BE5103">
 </head>
 <body>
 <main>
 
+    <div class="hero">
     <header class="top">
         <nav>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <a class="status" href="#contact"><span class="status-dot" aria-hidden="true"></span>Taking new clients</a>
+            <a class="button email-me" href="#contact">Email me</a>
         </nav>
     </header>
 
     <div class="typed-wrap">
-        <span>> </span>
+        <span aria-hidden="true">> </span>
         <div class="typed">
             <h1>Shaun Santa Cruz</h1>
         </div>
     </div>
 
     <div class="intro">
-        <p>Hi, I’m Shaun 👋. I've been building custom websites for 15+ years from my home base in Missoula, Montana. I work with great clients and love solving tough problems with clean code. <a href="#projects" class="buttons">View Projects</a></p>
+        <p>I’m a WordPress developer in Missoula, Montana, working with nonprofits, small businesses, and agencies.</p>
     </div>
 
-    <div class="terminal">
-        <div id="bar">
-            <div id="button-red"></div>
-            <div id="button-yellow"></div>
-            <div id="button-green"></div>
+    <div class="proof">
+        <div>
+            <ul class="stats">
+                <li><strong>20+</strong> years building and maintaining websites</li>
+                <li><strong>15+</strong> years with my longest-standing clients</li>
+            </ul>
+            <p class="logos-label" id="logos-label">Trusted by</p>
+            <ul class="logos" aria-labelledby="logos-label">
+                <li><img src="img/ml-logo.png" alt="Mountain Line" width="1100" height="1120"></li>
+                <li><img src="img/meic.png" alt="Montana Environmental Information Center" width="1200" height="474"></li>
+                <li><img src="img/bollyx-logo.svg" alt="BollyX" width="1360" height="390"></li>
+                <li><img class="logo-dark" src="img/condensed.png" alt="Condensed" width="1000" height="241"></li>
+            </ul>
         </div>
-        <div id="screen">
-            <p class="command">Shaun.currentLocation</p>
-            <p class="response text">Missoula, Montana</p>
-
-            <p class="command">Shaun.contactInfo</p>
-            <p class="email-link response array">, <a class="array-element" href="https://www.linkedin.com/in/shaunsantacruz/" target="_blank">LinkedIn</a>,
-                <a class="array-element" href="https://github.com/shaunsantacruz" target="_blank">Github</a>
-            </p>
-
-            <p class="command">Shaun.interests</p>
-            <p class="response array">
-                <span class="array-element">Woodworking</span>,
-                <span class="array-element">Cycling</span>,
-                <span class="array-element">Running</span>,
-                <span class="array-element">Gaming</span>
-            </p>
-
-            <p class="command">Shaun.services</p>
-            <p class="response array">
-                <span class="array-element">Headless WP solutions</span>,
-                <span class="array-element">WP custom development</span>,
-                <span class="array-element">Site Optimization</span>
-            </p>
-
-            <p class="command">Shaun.skills</p>
-            <p class="response array">
-                <span class="array-element">PHP</span>,
-                <span class="array-element">JavaScript</span>,
-                <span class="array-element">React</span>,
-                <span class="array-element">Git</span>,
-                <span class="array-element">GraphQL</span>,
-                <span class="array-element">MySQL</span>,
-                <span class="array-element">SEO</span>
-            </p>
-
-            <p class="command">Shaun.CurrentClients</p>
-            <p class="response array">
-                <a class="array-element" href="https://bollyx.com/" target="_blank">BollyX</a>,
-                <a class="array-element" href="https://meic.org/" target="_blank">Montana Environmental Information Center</a>,
-                <a class="array-element" href="https://mountainline.com/" target="_blank">Mountain Line</a>,
-                <a class="array-element" href="https://mmadesignllc.com/" target="_blank">MMA Design LLC</a>
-            </p>
-
-            <p class="command">
-                <span class="cursor">&nbsp</span>
-            </p>
-        </div>
+        <figure class="testimonial">
+            <blockquote>
+                <p>Shaun Santa Cruz has been vital support for our small nonprofit team. He is exceedingly professional, responsive, and capable, and I enjoy working with him. I highly recommend Shaun for your website and technical needs.</p>
+            </blockquote>
+            <figcaption><strong>Katy Spence</strong>, Communications &amp; Engagement Director, MEIC</figcaption>
+        </figure>
+    </div>
     </div>
 
     <div id="projects" class="projects">
         <header>
-            <h2>Projects</h2>
-            <p><small>All projects are a collaboration with <a href="https://condensed.io" target="_blank">Condensed.io</a> unless otherwise noted.</small></p>
+            <h2>Current clients</h2>
         </header>
+
         <div class="project">
-            <div class="thumb">
-                <img src="img/ematm.png" alt="Abstract Painting">
+            <div class="thumb ml-img">
+                <img loading="lazy" src="img/ml-logo.png" alt="">
             </div>
             <div class="content">
-                <h3>Emily and Alice Trumbull Mason Foundation</h3>
+                <h3>Mountain Line</h3>
+                <p class="subtitle">Missoula’s public transit system</p>
                 <div class="text">
-                    <p>Implemented a headless WordPress architecture using React and Apollo Client for a seamless front-end experience. Developed the integration between WordPress as a content management system and the React-powered front-end.</p>
+                    <p>I keep Mountain Line’s WordPress site fast, secure, and updated. I also work with their staff to plan and build new features. Right now I’m building a new way for riders to navigate the system.</p>
                 </div>
                 <div class="tags">
-                    <span>React</span>
-                    <span>Apollo Client</span>
-                    <span>GraphQL</span>
-                    <span>WordPress</span>
-                    <span>Custom Theme Dev</span>
+                    <span>Maintenance</span>
+                    <span>Performance</span>
+                    <span>Security</span>
+                    <span>Feature Development</span>
                 </div>
-                <div class="cta">
-                    <a class="button" href="https://ematm.org" target="_blank">View Project</a>
-                    <a class="button -ghost" href="https://condensed.io/case-studies/ematm" target="_blank">Case Study</a>
-                </div>
+                <a class="button" href="https://mountainline.com/" target="_blank">Visit site<span class="visually-hidden">: Mountain Line</span></a>
             </div>
         </div>
 
         <div class="project">
             <div class="thumb">
-                <img src="img/bod.png" alt="BollyX Dancer">
+                <img loading="lazy" src="img/meic.png" alt="" class="meic-img">
             </div>
             <div class="content">
+                <h3>Montana Environmental Information Center</h3>
+                <p class="subtitle">A Montana nonprofit that has worked to protect the state’s environment since 1973</p>
+                <div class="text">
+                    <p>I maintain MEIC’s WordPress site and add new features to it. When I started, their site’s files lived only on the web host. I moved them into GitHub with automatic deploys, so every change is tracked and can be undone. For their campaign on mining pollution in the Elk and Kootenai rivers, I made interactive maps of water-testing stations and their pollution data. When their post URLs changed, I wrote a plugin that sends years of old links to the new addresses.</p>
+                </div>
+                <div class="tags">
+                    <span>Maintenance</span>
+                    <span>Performance</span>
+                    <span>Mapbox</span>
+                    <span>DNS</span>
+                    <span>Deployment</span>
+                </div>
+                <a class="button" href="https://meic.org/" target="_blank">Visit site<span class="visually-hidden">: MEIC</span></a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="thumb">
+                <img loading="lazy" src="img/mma.webp" alt="" class="mma-img">
+            </div>
+            <div class="content">
+                <h3>MMA Design</h3>
+                <p class="subtitle">Space and technology engineering firm</p>
+                <div class="text">
+                    <p>I maintain MMA Design’s WordPress site, including the Content Security Policy it needs for compliance. The policy limits what code the site can load. I also built the web app their office uses to check visitors in and out.</p>
+                </div>
+                <div class="tags">
+                    <span>Maintenance</span>
+                    <span>Security</span>
+                </div>
+                <a class="button" href="https://mmadesignllc.com/" target="_blank">Visit site<span class="visually-hidden">: MMA Design</span></a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="thumb ml-img hhaa-img">
+                <img loading="lazy" src="img/hhaa.webp" alt="">
+            </div>
+            <div class="content">
+                <h3>Helena Hunters &amp; Anglers Association</h3>
+                <p class="subtitle">A Helena nonprofit that speaks up for public land, wildlife habitat, and ethical hunting</p>
+                <div class="text">
+                    <p>I train the board to update their WordPress site on their own. Right now I’m advising them on security upgrades. I’m also helping them reorganize the site so visitors can find what they need.</p>
+                </div>
+                <div class="tags">
+                    <span>Training</span>
+                    <span>Consulting</span>
+                    <span>Site planning</span>
+                    <span>Security</span>
+                </div>
+                <a class="button" href="https://helenahuntersandanglers.org/" target="_blank">Visit site<span class="visually-hidden">: Helena Hunters &amp; Anglers Association</span></a>
+            </div>
+        </div>
+
+        <header class="-divided">
+            <h2>Built from scratch (with Condensed.io)</h2>
+            <p>Custom sites I built with <a href="https://condensed.io" target="_blank">Condensed.io</a> from the ground up.</p>
+        </header>
+
+        <div class="project -agency">
+            <div class="thumb">
+                <img loading="lazy" src="img/bod.webp" alt="">
+            </div>
+            <div class="content">
+                <p class="eyebrow">With Condensed.io</p>
                 <h3>BollyX On Demand</h3>
                 <div class="text">
-                    <p>BollyX On Demand was developed from the ground up as a subscription-based fitness video streaming platform. Since 2014, I’ve led its development and product strategy, ensuring seamless integration with BollyX's successful <a href="https://training.bollyx.com/" target="_blank">online instructor portal</a>, which offers <a href="https://bollyx.com/classes-and-events/" target="_blank">training worldwide</a>. Beyond BollyX On Demand, I lead development across their other platforms as well, creating a unified experience across all sites.</p>
-                    <p>For this project, I was responsible for:</p>
-                    <ul>
-                        <li>Developed a <strong>custom subscription platform</strong> leveraging <strong>Stripe’s PHP API</strong> for seamless payment processing.</li>
-                        <li>Implemented <strong>secure video URL token signing</strong> to safeguard <strong>intellectual property</strong> and prevent unauthorized access.</li>
-                        <li>Engineered a <strong>custom workout builder</strong> using <strong>React</strong>, enabling users to create personalized fitness routines.</li>
-                        <li>Designed a <strong>quick-start feature</strong> that dynamically generates <strong>playlists</strong> based on the <strong>BX dance format</strong>, tailoring workouts to the user’s available time.</li>
-                        <li>Conceptualized and built an <strong>intuitive custom playlist maker</strong>, enhancing user experience and flexibility in workout curation.</li>
-                    </ul>
+                    <p>BollyX On Demand is a subscription fitness video streaming platform we built from the ground up. Since 2014, I’ve led its development and product strategy. It connects to BollyX’s <a href="https://training.bollyx.com/" target="_blank">online instructor portal</a>, which offers <a href="https://bollyx.com/classes-and-events/" target="_blank">training worldwide</a>. I also lead development on BollyX’s other platforms and keep them consistent with each other.</p>
+                    <details class="more">
+                        <summary>For this project, I was responsible for</summary>
+                        <ul>
+                            <li>Developed a custom subscription platform that processes payments through Stripe’s PHP API.</li>
+                            <li>Implemented secure video URL token signing to protect the videos from unauthorized access.</li>
+                            <li>Built a custom workout builder in React that lets members create their own fitness routines.</li>
+                            <li>Designed a quick-start feature that generates a playlist in the BX dance format to fit the time a member has.</li>
+                            <li>Designed and built a custom playlist maker for members who want to choose their own videos.</li>
+                        </ul>
+                    </details>
                 </div>
                 <div class="tags">
                     <span>Stripe API</span>
@@ -143,165 +181,144 @@
                     <span>WordPress</span>
                 </div>
                 <div class="cta">
-                    <a class="button" href="https://bod.bollyx.com" target="_blank">View Project</a>
-                    <a class="button -ghost" href="https://condensed.io/case-studies/bollyx" target="_blank">Case Study</a>
+                    <a class="button" href="https://bod.bollyx.com" target="_blank">Visit site<span class="visually-hidden">: BollyX On Demand</span></a>
+                    <a class="button -ghost" href="https://condensed.io/case-studies/bollyx" target="_blank">Case study on Condensed.io</a>
                 </div>
             </div>
         </div>
 
-        <div class="project">
-            <div class="thumb" style="background: #eaf2fa;">
-                <img class="gerben-img" src="img/gerben.svg" alt="Reg mark">
-            </div>
-            <div class="content">
-                <h3>Gerben Law</h3>
-                <div class="text">
-                    <p>Developed a custom block theme and meticulously removed all legacy CMS wrappers from the database. Migrated their USPTO trademark library API integration from a system cron to a WordPress plugin. Additionally, collaborated with the client to optimize site performance and enhance SEO for better visibility and search indexing.</p>                </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Plugin Development</span>
-                    <span>Custom Block Theme</span>
+        <div class="project-grid">
+            <div class="project -agency">
+                <div class="thumb">
+                    <img loading="lazy" src="img/ematm.webp" alt="">
                 </div>
-                <a class="button" href="https://www.gerbenlaw.com/" target="_blank">View Project</a>
+                <div class="content">
+                    <p class="eyebrow">With Condensed.io</p>
+                    <h3>Emily and Alice Trumbull Mason Foundation</h3>
+                    <div class="text">
+                        <p>I set up the foundation’s site so staff edit content in WordPress and visitors see a separate front end built in React. I wrote the code that connects the two. Visitors never reach WordPress directly, which makes the site faster and harder to attack.</p>
+                    </div>
+                    <div class="tags">
+                        <span>React</span>
+                        <span>Apollo Client</span>
+                        <span>GraphQL</span>
+                        <span>WordPress</span>
+                        <span>Custom Theme Dev</span>
+                    </div>
+                    <div class="cta">
+                        <a class="button" href="https://ematm.org" target="_blank">Visit site<span class="visually-hidden">: Emily and Alice Trumbull Mason Foundation</span></a>
+                        <a class="button -ghost" href="https://condensed.io/case-studies/ematm" target="_blank">Case study</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="project">
-            <div class="thumb">
-                <img src="img/saul.png" alt="Saul Website">
-            </div>
-            <div class="content">
-                <h3>The Saul Steinberg Foundation</h3>
-                <div class="text">
-                    <p>Developed a new website for The Saul Steinberg Foundation, leveraging WordPress's taxonomy system to streamline artwork organization on the backend and enable seamless filtering on the front-end.</p>                </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Custom Theme Dev</span>
+            <div class="project -agency">
+                <div class="thumb" style="background: #eaf2fa;">
+                    <img loading="lazy" class="gerben-img" src="img/gerben.svg" alt="">
                 </div>
-                <a class="button" href="https://saulsteinbergfoundation.org/" target="_blank">View Project</a>
+                <div class="content">
+                    <p class="eyebrow">With Condensed.io</p>
+                    <h3>Gerben Law</h3>
+                    <div class="text">
+                        <p>I built Gerben Law a new WordPress theme with blocks made for their content, and cleaned leftover markup from their old CMS out of every page. Their site shows trademark data from the USPTO. I moved the code that fetches it from a separate server script into a WordPress plugin. I also helped speed up the site and improve its SEO.</p>
+                    </div>
+                    <div class="tags">
+                        <span>Plugin Development</span>
+                        <span>Custom Block Theme</span>
+                    </div>
+                    <a class="button" href="https://www.gerbenlaw.com/" target="_blank">Visit site<span class="visually-hidden">: Gerben Law</span></a>
+                </div>
             </div>
-        </div>
 
-        <div class="project">
-            <div class="thumb">
-                <img src="img/vessel1.png" alt="Saul Website">
-            </div>
-            <div class="content">
-                <h3>Vessel Studios</h3>
-                <div class="text">
-                    <p>I have been the sole developer across three iterations of their website, maintaining a long-standing partnership to evolve and optimize their online presence. Vessel Studios is a leading 3D medical animation studio that transforms complex scientific concepts into visually compelling narratives. </p>
+            <div class="project -agency">
+                <div class="thumb">
+                    <img loading="lazy" src="img/saul.webp" alt="">
                 </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Custom Theme Dev</span>
+                <div class="content">
+                    <p class="eyebrow">With Condensed.io</p>
+                    <h3>The Saul Steinberg Foundation</h3>
+                    <div class="text">
+                        <p>I built the foundation’s new website. Staff sort the artwork into categories in WordPress, and visitors use those categories to filter the collection.</p>
+                    </div>
+                    <div class="tags">
+                        <span>Custom Theme Dev</span>
+                    </div>
+                    <div class="cta">
+                        <a class="button" href="https://saulsteinbergfoundation.org/" target="_blank">Visit site<span class="visually-hidden">: The Saul Steinberg Foundation</span></a>
+                        <a class="button -ghost" href="https://condensed.io/case-studies/saul-steinberg-foundation" target="_blank">Case study</a>
+                    </div>
                 </div>
-                <a class="button" href="https://vesselstudios.com/" target="_blank">View Project</a>
             </div>
-        </div>
 
-        <header>
-            <h2>Other Clients</h2>
-        </header>
-
-        <div class="project">
-            <div class="thumb">
-                <img src="img/meic.png" alt="MEIC" class="meic-img">
-            </div>
-            <div class="content">
-                <h3>Montana Environmental Information Center</h3>
-                <div class="text">
-                    <p>Montana Environmental Information Center (MEIC) is a nonprofit advocacy group founded in 1973 to protect and restore Montana’s natural environment.</p>
-                    <p>For this project, I was responsible for:</p>
-                    <ul>
-                        <li>Optimized resource-heavy plugins to enhance site performance and reliability.</li>
-                        <li>Improved front-end load times by diagnosing and resolving performance bottlenecks.</li>
-                        <li>Fixed various bugs and layout issues to ensure a seamless user experience across devices.</li>
-                    </ul>
+            <div class="project -agency">
+                <div class="thumb">
+                    <img loading="lazy" src="img/vessel1.webp" alt="">
                 </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Maintenance</span>
-                    <span>Performance</span>
+                <div class="content">
+                    <p class="eyebrow">With Condensed.io</p>
+                    <h3>Vessel Studios</h3>
+                    <div class="text">
+                        <p>Vessel Studios makes 3D medical animations. Since 2013, I’ve been the only developer on all three versions of their website.</p>
+                    </div>
+                    <div class="tags">
+                        <span>Custom Theme Dev</span>
+                    </div>
+                    <div class="cta">
+                        <a class="button" href="https://vesselstudios.com/" target="_blank">Visit site<span class="visually-hidden">: Vessel Studios</span></a>
+                        <a class="button -ghost" href="https://condensed.io/case-studies/vessel-studios" target="_blank">Case study</a>
+                    </div>
                 </div>
-                <a class="button" href="https://meic.org/" target="_blank">View Project</a>
-            </div>
-        </div>
-
-        <div class="project">
-            <div class="thumb">
-                <img src="img/mma.png" alt="MEIC" class="mma-img">
-            </div>
-            <div class="content">
-                <h3>MMA Design</h3>
-                <div class="text">
-                    <p>MMA Design is a space and technology consulting firm specializing in the design and development of innovative solutions for the aerospace, defense, and commercial sectors.</p>
-                    <p>For this project, I was responsible for:</p>
-                    <ul>
-                        <li>Implemented and maintain a Content Security Policy (CSP) to ensure compliance and enhance security.</li>
-                        <li>Developed an on-site check-in/check-out web application for streamlined visitor management.</li>
-                        <li>Designed and built reusable web components to improve development efficiency and consistency.</li>
-                    </ul>
-                </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Maintenance</span>
-                    <span>Security</span>
-                </div>
-                <a class="button" href="https://mmadesignllc.com/" target="_blank">View Project</a>
-            </div>
-        </div>
-
-        <div class="project">
-            <div class="thumb ml-img">
-                <img src="img/ml-logo.png" alt="Mountain Line">
-            </div>
-            <div class="content">
-                <h3>Mountain Line</h3>
-                <div class="text">
-                    <p>Ongoing WordPress development and support for Missoula’s public transit system. I help keep the site fast, secure, and easy to update, while partnering with the team to ship improvements that make rider information clearer and more accessible.</p>
-                    <p>For this project, I was responsible for:</p>
-                    <ul>
-                        <li>Improved site reliability and performance by diagnosing bottlenecks and reducing plugin overhead.</li>
-                        <li>Implemented security best practices and maintenance workflows (updates, monitoring, backups, and issue triage).</li>
-                        <li>Collaborated with stakeholders to plan and deliver new features, iterating quickly from ideas to production.</li>
-                        <li>Currently developing a new way to help riders navigate the system more efficiently</li>
-                    </ul>
-                </div>
-                <div class="tags">
-                    <span>WordPress</span>
-                    <span>Maintenance</span>
-                    <span>Performance</span>
-                    <span>Security</span>
-                    <span>Feature Development</span>
-                </div>
-                <a class="button" href="https://mountainline.com/" target="_blank">View Project</a>
             </div>
         </div>
     </div>
+
+    <section id="about" class="about">
+        <img src="img/shaun.jpg" alt="Shaun outdoors in the Montana mountains" width="481" height="640" loading="lazy">
+        <div class="about-text">
+            <h2>About me</h2>
+            <p>When I’m not writing code, I’m on my mountain bike, at the gym, or in my shop woodworking. I also play more video games than I usually admit to clients.</p>
+            <p>I’m also a big baseball fan and root for the Seattle Mariners, which is painful and exciting all at once! If you know, you know.</p>
+            <h3>Skills</h3>
+            <ul class="skills">
+                <li>WordPress</li>
+                <li>PHP</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Git</li>
+                <li>GraphQL</li>
+                <li>MySQL</li>
+                <li>SEO</li>
+            </ul>
+        </div>
+    </section>
 </main>
 <footer id="contact">
-    <h3>Contact Me!</h3>
-    <p class="email-link">
-        | <a class="array-element" href="https://www.linkedin.com/in/shaunsantacruz/" target="_blank">LinkedIn</a> |
-        <a class="array-element" href="https://github.com/shaunsantacruz" target="_blank">Github</a>
+    <h3>Connect with me</h3>
+    <p>
+        <a class="email-me email-text" href="#contact">Email me</a> |
+        <a href="https://www.linkedin.com/in/shaunsantacruz/" target="_blank">LinkedIn</a>
     </p>
 </footer>
 <script>
   function showEmail() {
-    var emailParts = [115,46,115,97,110,116,97,99,114,117,122,64,103,109,97,105,108,46,99,111,109];
+    var emailParts = [115,104,97,117,110,64,115,104,97,117,110,115,97,110,116,97,99,114,117,122,46,99,111,109];
     var email = "";
     for (var i = 0; i < emailParts.length; i++) {
       email += String.fromCharCode(emailParts[i]);
     }
 
-    // Find the p with the id email-link and append the email link
-    const emailLinks = document.querySelectorAll(".email-link");
-
-    emailLinks.forEach((el) => {
-        el.insertAdjacentHTML("afterbegin",'<a class="array-element" href="mailto:' + email + '">' + email + '</a>');
+    // "Email me" links: the address is never in the HTML; without this script they point to #contact
+    document.querySelectorAll(".email-me").forEach((el) => {
+        el.href = "mailto:" + email;
+    });
+    // footer shows the address itself so people can copy it
+    document.querySelectorAll(".email-text").forEach((el) => {
+        el.textContent = email;
     });
   }
   window.addEventListener("load", showEmail);
+
 </script>
 </body>
 </html>
